@@ -1,0 +1,11 @@
+order_id,product,quantity,price
+1,Phone,2,500.0
+2,Laptop,1,1200.0
+3,Tablet,3,300.0
+4,Headphones,5,80.0
+5,Monitor,2,250.0
+6,Keyboard,4,40.0
+7,Mouse,6,25.0
+8,Printer,1,200.0
+9,Camera,2,700.0
+10,Speaker,3,150.0

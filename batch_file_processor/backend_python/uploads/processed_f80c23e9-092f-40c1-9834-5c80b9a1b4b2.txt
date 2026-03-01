@@ -1,0 +1,6 @@
+Order ID,Customer,Product,Quantity,Price,Date
+1001,John Doe,Laptop,1,1200,2026-02-28
+1002,Jane Smith,Smartphone,2,800,2026-02-27
+1003,Emily Johnson,Headphones,3,150,2026-02-26
+1004,Michael Brown,Monitor,1,300,2026-02-25
+1005,Linda Davis,Keyboard,5,50,2026-02-24

@@ -1,0 +1,5 @@
+order_id,product,quantity,price
+1.0,Phone,2,500.0
+2.0,Laptop,abc,1200.0
+3.0,Tablet,3,300.0
+4.0,Headphones,?,80.0

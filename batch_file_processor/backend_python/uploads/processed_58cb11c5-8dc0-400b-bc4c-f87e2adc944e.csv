@@ -1,0 +1,11 @@
+order_id,product,quantity,price
+1.0,Phone,2.0,500.0
+2.0,Laptop,1.0,1200.0
+3.0,Tablet,3.0,300.0
+4.0,Headphones,5.0,80.0
+5.0,Monitor,2.0,250.0
+6.0,Keyboard,4.0,40.0
+7.0,Mouse,6.0,25.0
+8.0,Printer,1.0,200.0
+9.0,Camera,2.0,700.0
+10.0,Speaker,3.0,150.0

@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans antialiased transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-dark-bg text-dark-text;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white/80 backdrop-blur-sm rounded-2xl shadow-soft border border-gray-100/50 transition-all duration-300 hover:shadow-lg overflow-hidden;
+  }
+
+  .dark .card {
+    @apply bg-dark-card/90 border-dark-border/50 shadow-soft-dark text-dark-text hover:border-gray-700/50;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary-600 to-primary-500 hover:from-primary-500 hover:to-primary-400 text-white font-medium py-2.5 px-5 rounded-xl transition-all duration-300 hover:shadow-glow hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-primary-500/50 focus:ring-offset-2 flex justify-center items-center gap-2 disabled:opacity-70 disabled:hover:transform-none disabled:hover:shadow-none disabled:cursor-not-allowed;
+  }
+
+  .dark .btn-primary {
+    @apply focus:ring-offset-dark-bg;
+  }
+
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50/80 text-gray-700 border border-gray-200 font-medium py-2.5 px-5 rounded-xl transition-all duration-300 hover:shadow-sm hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-gray-200 flex justify-center items-center gap-2;
+  }
+
+  .dark .btn-secondary {
+    @apply bg-dark-bg/50 hover:bg-dark-border/50 text-dark-text border-dark-border focus:ring-dark-border;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-gray-200 bg-white/50 px-4 py-2.5 text-gray-900 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-primary-500/10 transition-all duration-200 disabled:bg-gray-100 disabled:cursor-not-allowed;
+  }
+
+  .dark .input-field {
+    @apply bg-dark-bg/50 border-dark-border text-dark-text focus:border-primary-500 focus:bg-dark-bg focus:ring-primary-500/20 disabled:bg-dark-card;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-gray-700 mb-1.5 ml-0.5;
+  }
+
+  .dark .label {
+    @apply text-dark-muted;
+  }
+
+  .glass-header {
+    @apply bg-white/70 dark:bg-dark-card/70 backdrop-blur-md border-b border-gray-200/50 dark:border-dark-border/50 sticky top-0 z-30;
+  }
+}
+
+/* Custom Scrollbar for modern look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300/80 rounded-full transition-colors hover:bg-gray-400;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  @apply bg-dark-border hover:bg-gray-600;
+}
